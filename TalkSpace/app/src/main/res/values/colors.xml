@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Couleurs fixes de la marque (logo, icône de lancement) -->
+    <color name="bleu_marque">#2446C8</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Rôles Material 3 -->
+    <color name="primaire">#2446C8</color>
+    <color name="sur_primaire">#FFFFFF</color>
+    <color name="primaire_conteneur">#DFE5FF</color>
+    <color name="sur_primaire_conteneur">#0A1B5C</color>
+    <color name="secondaire">#0B7A5E</color>
+    <color name="sur_secondaire">#FFFFFF</color>
+    <color name="secondaire_conteneur">#CFF3E5</color>
+    <color name="sur_secondaire_conteneur">#00382A</color>
+    <color name="tertiaire">#8A5A00</color>
+    <color name="sur_tertiaire">#FFFFFF</color>
+    <color name="tertiaire_conteneur">#FFE2B0</color>
+    <color name="sur_tertiaire_conteneur">#2C1B00</color>
+    <color name="erreur">#B3261E</color>
+    <color name="sur_erreur">#FFFFFF</color>
+    <color name="surface">#F7F8FC</color>
+    <color name="surface_carte">#FFFFFF</color>
+    <color name="surface_basse">#F1F3FA</color>
+    <color name="surface_moyenne">#EBEEF7</color>
+    <color name="surface_haute">#E4E8F3</color>
+    <color name="surface_max">#DDE2EF</color>
+    <color name="sur_surface">#151A2D</color>
+    <color name="sur_surface_douce">#555D78</color>
+    <color name="contour">#858DA8</color>
+    <color name="contour_leger">#D5DAE8</color>
+
+    <!-- Discussion -->
+    <color name="bulle_envoyee">#2446C8</color>
+    <color name="sur_bulle_envoyee">#FFFFFF</color>
+    <color name="sur_bulle_envoyee_douce">#D9E0FF</color>
+    <color name="bulle_recue">#FFFFFF</color>
+    <color name="accuse_lu">#8CF0CF</color>
+    <color name="citation">#EDF0F8</color>
+    <color name="vote_fond">#EBEEF7</color>
+    <color name="vote_barre">#BFE9D9</color>
+    <color name="sur_vote">#151A2D</color>
+</resources>

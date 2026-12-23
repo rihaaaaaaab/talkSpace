@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/action_rechercher" android:icon="@drawable/ic_search" android:title="@string/rechercher_discussion" app:showAsAction="ifRoom" />
+    <item android:id="@+id/action_infos" android:title="@string/infos_groupe" app:showAsAction="never" />
+    <item android:id="@+id/action_sourdine" android:title="@string/sourdine_activer" app:showAsAction="never" />
+    <item android:id="@+id/action_rappel" android:title="@string/creer_rappel" app:showAsAction="never" />
+</menu>

@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Navigation -->
+    <string name="app_name">TalkSpace</string>
+    <string name="nav_discussions">Discussions</string>
+    <string name="nav_contacts">Contacts</string>
+    <string name="nav_rappels">Rappels</string>
+    <string name="nav_profil">Profil</string>
+
+    <!-- Actions communes -->
+    <string name="annuler">Annuler</string>
+    <string name="enregistrer">Enregistrer</string>
+    <string name="continuer">Continuer</string>
+    <string name="fermer">Fermer</string>
+    <string name="retour">Retour</string>
+    <string name="ajouter">Ajouter</string>
+    <string name="retirer">Retirer</string>
+    <string name="supprimer">Supprimer</string>
+    <string name="modifier">Modifier</string>
+    <string name="partager">Partager</string>
+    <string name="copier">Copier</string>
+    <string name="copie">Texte copié</string>
+    <string name="envoyer">Envoyer</string>
+    <string name="importer">Importer</string>
+    <string name="quitter">Quitter</string>
+
+    <!-- Messages communs -->
+    <string name="champ_obligatoire">Ce champ est obligatoire</string>
+    <string name="erreur_generale">L\'opération a échoué. Réessayez.</string>
+    <string name="aucune_application">Aucune application ne peut effectuer cette action</string>
+    <string name="aucun_resultat">Aucun message ne correspond à la recherche</string>
+
+    <!-- Authentification -->
+    <string name="connexion_titre">Bon retour parmi nous</string>
+    <string name="connexion_sous_titre">Connectez-vous pour retrouver vos discussions.</string>
+    <string name="email">Adresse e-mail</string>
+    <string name="mot_de_passe">Mot de passe</string>
+    <string name="confirmation">Confirmer le mot de passe</string>
+    <string name="se_souvenir">Se souvenir de moi</string>
+    <string name="mot_de_passe_oublie">Mot de passe oublié ?</string>
+    <string name="mot_de_passe_oublie_titre">Mot de passe oublié</string>
+    <string name="se_connecter">Se connecter</string>
+    <string name="creer_compte">Créer un compte</string>
+    <string name="compte_demo">Utiliser un compte de démonstration</string>
+    <string name="prenom">Prénom</string>
+    <string name="nom">Nom</string>
+    <string name="question_secrete">Question secrète</string>
+    <string name="reponse_secrete">Votre réponse</string>
+    <string name="question_explication">Cette question vous permettra de retrouver l\'accès à votre compte si vous oubliez le mot de passe.</string>
+    <string name="regle_mot_de_passe">8 caractères minimum, avec une lettre et un chiffre</string>
+    <string name="erreur_email">Adresse e-mail invalide</string>
+    <string name="erreur_nom">Au moins 2 caractères</string>
+    <string name="erreur_confirmation">Les deux mots de passe sont différents</string>
+    <string name="email_deja_utilise">Un compte existe déjà avec cet e-mail</string>
+    <string name="identifiants_incorrects">E-mail ou mot de passe incorrect</string>
+    <string name="trop_d_essais">Trop d\'essais. Réessayez dans %1$d s.</string>
+    <string name="patienter">Trop d\'essais. Patientez 30 secondes.</string>
+    <string name="oubli_explication">Indiquez votre e-mail, puis répondez à votre question secrète.</string>
+    <string name="question_absente">Aucune question secrète trouvée pour cet e-mail</string>
+    <string name="nouveau_mot_de_passe">Nouveau mot de passe</string>
+    <string name="mot_de_passe_actuel">Mot de passe actuel</string>
+    <string name="changer_mot_de_passe">Changer le mot de passe</string>
+    <string name="mot_de_passe_change">Mot de passe modifié</string>
+    <string name="mot_de_passe_incorrect">Mot de passe incorrect</string>
+    <string name="reponse_incorrecte">Réponse incorrecte</string>
+    <string name="modifier_question">Modifier la question secrète</string>
+    <string name="question_enregistree">Question secrète enregistrée</string>
+
+    <!-- Discussions et contacts -->
+    <string name="rechercher_discussions">Rechercher une discussion</string>
+    <string name="rechercher_contacts">Rechercher un contact</string>
+    <string name="filtre_toutes">Toutes</string>
+    <string name="filtre_non_lues">Non lues</string>
+    <string name="filtre_privees">Privées</string>
+    <string name="filtre_groupes">Groupes</string>
+    <string name="filtre_archivees">Archivées</string>
+    <string name="vide_discussions">Aucune discussion ici.\nChoisissez un contact pour commencer.</string>
+    <string name="vide_contacts">Aucun contact trouvé.</string>
+    <string name="epingler">Épingler</string>
+    <string name="detacher">Détacher</string>
+    <string name="epinglee">Discussion épinglée</string>
+    <string name="archiver">Archiver</string>
+    <string name="desarchiver">Désarchiver</string>
+    <string name="sourdine_activer">Mettre en sourdine</string>
+    <string name="sourdine_desactiver">Réactiver les notifications</string>
+    <string name="en_sourdine">En sourdine</string>
+    <string name="brouillon">Brouillon : %1$s</string>
+    <string name="supprimer_discussion">Supprimer la discussion</string>
+    <string name="supprimer_discussion_question">L\'historique disparaîtra pour vous seulement. L\'autre personne le gardera.</string>
+    <string name="importer_contacts">Importer des contacts fictifs</string>
+    <string name="importer_explication">Quatre contacts fictifs seront ajoutés depuis un service public de test (API REST). Une connexion Internet est nécessaire.</string>
+    <string name="import_impossible">Import impossible. Vérifiez la connexion Internet.</string>
+
+    <!-- Messages -->
+    <string name="ecrire_message">Votre message</string>
+    <string name="joindre">Joindre</string>
+    <string name="vide_messages">Pas encore de message.\nÉcrivez le premier.</string>
+    <string name="rechercher_discussion">Rechercher dans la discussion</string>
+    <string name="discussion_introuvable">Cette discussion n\'est plus accessible</string>
+    <string name="envoi_impossible">Vous ne faites plus partie de cette discussion</string>
+    <string name="repondre">Répondre</string>
+    <string name="reponse_a">Réponse à %1$s</string>
+    <string name="modification">Modification du message</string>
+    <string name="modifie_a">modifié · %1$s</string>
+    <string name="message_supprime">Message supprimé</string>
+    <string name="supprimer_message">Supprimer le message</string>
+    <string name="supprimer_message_question">Il sera supprimé pour tout le monde.</string>
+    <string name="transferer">Transférer</string>
+    <string name="transferer_a">Transférer à</string>
+    <string name="transfere">Message transféré</string>
+    <string name="favori">Favori</string>
+    <string name="ajouter_favori">Ajouter aux favoris</string>
+    <string name="retirer_favori">Retirer des favoris</string>
+    <string name="messages_favoris">Messages favoris</string>
+    <string name="vide_favoris">Aucun favori.\nAppuyez longuement sur un message pour en ajouter un.</string>
+    <string name="lu">Lu</string>
+    <string name="envoye">Envoyé</string>
+    <string name="photo_partagee">Photo partagée</string>
+    <string name="photo_indisponible">Photo indisponible</string>
+    <string name="prendre_photo">Prendre une photo</string>
+    <string name="choisir_image">Choisir une image</string>
+    <string name="choisir_fichier">Joindre un fichier</string>
+    <string name="inserer_emoji">Insérer un emoji</string>
+    <string name="image_illisible">Impossible de lire cette image</string>
+    <string name="fichier_illisible">Impossible de lire ce fichier</string>
+    <string name="fichier_trop_gros">Fichier trop volumineux (25 Mo maximum)</string>
+    <string name="statut_et_activite">%1$s · actif : %2$s</string>
+
+    <!-- Groupes -->
+    <string name="nouveau_groupe">Nouveau groupe</string>
+    <string name="nom_groupe">Nom du groupe</string>
+    <string name="description_groupe">Description (facultatif)</string>
+    <string name="choisir_membres">Choisissez au moins un membre</string>
+    <string name="creer_groupe">Créer le groupe</string>
+    <string name="infos_groupe">Infos du groupe</string>
+    <string name="modifier_groupe">Modifier le groupe</string>
+    <string name="ajouter_membres">Ajouter des membres</string>
+    <string name="tous_membres">Tous vos contacts sont déjà dans le groupe</string>
+    <string name="admin">Admin</string>
+    <string name="vous">%1$s (vous)</string>
+    <string name="envoyer_message">Envoyer un message</string>
+    <string name="nommer_admin">Nommer admin</string>
+    <string name="retirer_admin">Retirer le rôle admin</string>
+    <string name="retirer_membre">Retirer du groupe</string>
+    <string name="retirer_question">Retirer %1$s du groupe ?</string>
+    <string name="quitter_groupe">Quitter le groupe</string>
+    <string name="quitter_question">Quitter « %1$s » ? Vous ne verrez plus ses messages.</string>
+    <string name="nouveau_sondage">Nouveau sondage</string>
+    <string name="question_sondage">Question</string>
+    <string name="option1">Option 1</string>
+    <string name="option2">Option 2</string>
+    <string name="option3">Option 3 (facultatif)</string>
+    <string name="option4">Option 4 (facultatif)</string>
+    <string name="deux_options">Indiquez au moins deux options différentes</string>
+    <string name="sondage_envoye">Sondage envoyé</string>
+    <string name="vote_ligne">%1$s  ·  %2$d</string>
+
+    <!-- Rappels et notifications -->
+    <string name="nouveau_rappel">Nouveau rappel</string>
+    <string name="creer_rappel">Créer un rappel</string>
+    <string name="titre_rappel">Que faut-il vous rappeler ?</string>
+    <string name="rappel_propose">Répondre à %1$s</string>
+    <string name="date_passee">Choisissez une date à venir</string>
+    <string name="rappel_enregistre">Rappel enregistré</string>
+    <string name="rappel_sans_notification">Rappel enregistré, mais les notifications sont désactivées</string>
+    <string name="vide_rappels">Aucun rappel.\nAjoutez une échéance, une réunion ou un devoir à rendre.</string>
+    <string name="marquer_termine">Marquer comme terminé</string>
+    <string name="en_retard">En retard : %1$s</string>
+    <string name="rappel">Rappel</string>
+    <string name="canal_messages">Messages</string>
+    <string name="canal_rappels">Rappels</string>
+    <string name="notification_test">Les notifications fonctionnent.</string>
+    <string name="notifications_bloquees">Les notifications sont désactivées dans TalkSpace ou dans Android</string>
+
+    <!-- Profil et paramètres -->
+    <string name="modifier_profil">Modifier le profil</string>
+    <string name="changer_photo">Changer la photo</string>
+    <string name="retirer_photo">Retirer la photo</string>
+    <string name="bio">Bio</string>
+    <string name="statut">Statut</string>
+    <string name="date_naissance">Date de naissance</string>
+    <string name="profil_enregistre">Profil enregistré</string>
+    <string name="stat_discussions">Discussions</string>
+    <string name="stat_messages">Messages</string>
+    <string name="stat_groupes">Groupes</string>
+    <string name="stat_favoris">Favoris</string>
+    <string name="parametres">Paramètres</string>
+    <string name="deconnexion">Se déconnecter</string>
+    <string name="deconnexion_question">Vos discussions restent sur ce téléphone.</string>
+    <string name="section_apparence">Apparence</string>
+    <string name="theme_systeme">Système</string>
+    <string name="theme_clair">Clair</string>
+    <string name="theme_sombre">Sombre</string>
+    <string name="section_notifications">Notifications</string>
+    <string name="notifications">Notifications</string>
+    <string name="notifications_detail">Nouveaux messages et rappels</string>
+    <string name="tester_notification">Envoyer une notification de test</string>
+    <string name="section_confidentialite">Confidentialité et sécurité</string>
+    <string name="activite_visible">Dernière activité visible</string>
+    <string name="activite_visible_detail">Vos contacts voient quand vous avez utilisé TalkSpace</string>
+    <string name="section_demo">Démonstration</string>
+    <string name="reponses_demo">Réponses automatiques</string>
+    <string name="reponses_demo_detail">Les comptes de démonstration répondent à vos messages privés après quelques secondes</string>
+    <string name="section_aide">Aide</string>
+    <string name="contacter_support">Contacter le support</string>
+    <string name="objet_support">TalkSpace : demande de contact</string>
+    <string name="a_propos">À propos de TalkSpace</string>
+    <string name="a_propos_texte">TalkSpace 2.3\nMessagerie en Java et SQLite. Les données restent sur ce téléphone.\n\nProjet EMSI 2026-2027\nNissrin Lachgar\nRihab Gouriani\nChaima Abzikar\nSokaina Amjad\nMaroua Chakour</string>
+
+    <plurals name="membres">
+        <item quantity="one">%d membre</item>
+        <item quantity="many">%d membres</item>
+        <item quantity="other">%d membres</item>
+    </plurals>
+    <plurals name="selection">
+        <item quantity="one">%d membre choisi</item>
+        <item quantity="many">%d membres choisis</item>
+        <item quantity="other">%d membres choisis</item>
+    </plurals>
+    <plurals name="contacts_importes">
+        <item quantity="one">%d contact ajouté</item>
+        <item quantity="many">%d contacts ajoutés</item>
+        <item quantity="other">%d contacts ajoutés</item>
+    </plurals>
+    <string-array name="questions_secretes">
+        <item>Quel est le nom de votre première école ?</item>
+        <item>Quelle est la ville de naissance de votre mère ?</item>
+        <item>Quel était le surnom de votre enfance ?</item>
+        <item>Quel est le titre de votre livre préféré ?</item>
+    </string-array>
+    <string-array name="statuts">
+        <item>Disponible</item>
+        <item>En cours</item>
+        <item>En révision</item>
+        <item>Occupé(e)</item>
+        <item>Ne pas déranger</item>
+    </string-array>
+</resources>

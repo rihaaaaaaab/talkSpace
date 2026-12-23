@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primaire">#AFC0FF</color>
+    <color name="sur_primaire">#0C2178</color>
+    <color name="primaire_conteneur">#2A44A8</color>
+    <color name="sur_primaire_conteneur">#DFE5FF</color>
+    <color name="secondaire">#7FD9BB</color>
+    <color name="sur_secondaire">#00382A</color>
+    <color name="secondaire_conteneur">#0A5A45</color>
+    <color name="sur_secondaire_conteneur">#CFF3E5</color>
+    <color name="tertiaire">#FFC463</color>
+    <color name="sur_tertiaire">#432C00</color>
+    <color name="tertiaire_conteneur">#614100</color>
+    <color name="sur_tertiaire_conteneur">#FFE2B0</color>
+    <color name="erreur">#F2B8B5</color>
+    <color name="sur_erreur">#601410</color>
+    <color name="surface">#10131F</color>
+    <color name="surface_carte">#1B2031</color>
+    <color name="surface_basse">#171B2A</color>
+    <color name="surface_moyenne">#1B2031</color>
+    <color name="surface_haute">#252B3F</color>
+    <color name="surface_max">#30374D</color>
+    <color name="sur_surface">#E5E8F4</color>
+    <color name="sur_surface_douce">#AEB6CF</color>
+    <color name="contour">#7A829C</color>
+    <color name="contour_leger">#363D54</color>
+
+    <color name="bulle_envoyee">#2F4BB8</color>
+    <color name="sur_bulle_envoyee">#FFFFFF</color>
+    <color name="sur_bulle_envoyee_douce">#D3DBFF</color>
+    <color name="bulle_recue">#252B3F</color>
+    <color name="accuse_lu">#8CF0CF</color>
+    <color name="citation">#30374D</color>
+    <color name="vote_fond">#30374D</color>
+    <color name="vote_barre">#0A5A45</color>
+    <color name="sur_vote">#E5E8F4</color>
+</resources>

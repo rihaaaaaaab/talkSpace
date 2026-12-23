@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/colorSurface"
+    android:orientation="vertical">
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/barre"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        app:title="@string/parametres"
+        app:navigationIcon="@drawable/ic_retour"
+        app:navigationContentDescription="@string/retour" />
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="0dp">
+            <TextView
+                style="@style/TitreSection"
+                android:text="@string/section_apparence" />
+            <com.google.android.material.button.MaterialButtonToggleGroup
+                android:id="@+id/theme"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="20dp"
+                android:layout_marginEnd="20dp"
+                app:singleSelection="true"
+                app:selectionRequired="true">
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/theme_systeme"
+                    style="?attr/materialButtonOutlinedStyle"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/theme_systeme" />
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/theme_clair"
+                    style="?attr/materialButtonOutlinedStyle"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/theme_clair" />
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/theme_sombre"
+                    style="?attr/materialButtonOutlinedStyle"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/theme_sombre" />
+            </com.google.android.material.button.MaterialButtonToggleGroup>
+            <TextView
+                style="@style/TitreSection"
+                android:text="@string/section_notifications" />
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/notifications"
+                style="@style/Ligne"
+                android:text="@string/notifications" />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingStart="20dp"
+                android:paddingEnd="88dp"
+                android:paddingBottom="8dp"
+                android:text="@string/notifications_detail"
+                android:textAppearance="?attr/textAppearanceBodySmall"
+                android:textColor="?attr/colorOnSurfaceVariant" />
+            <TextView
+                android:id="@+id/tester"
+                style="@style/Ligne"
+                android:drawableStart="@drawable/ic_rappel"
+                android:text="@string/tester_notification" />
+            <TextView
+                style="@style/TitreSection"
+                android:text="@string/section_confidentialite" />
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/activite"
+                style="@style/Ligne"
+                android:text="@string/activite_visible" />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingStart="20dp"
+                android:paddingEnd="88dp"
+                android:paddingBottom="8dp"
+                android:text="@string/activite_visible_detail"
+                android:textAppearance="?attr/textAppearanceBodySmall"
+                android:textColor="?attr/colorOnSurfaceVariant" />
+            <TextView
+                android:id="@+id/mot_de_passe"
+                style="@style/Ligne"
+                android:drawableStart="@drawable/ic_cadenas"
+                android:text="@string/changer_mot_de_passe" />
+            <TextView
+                android:id="@+id/question"
+                style="@style/Ligne"
+                android:drawableStart="@drawable/ic_info"
+                android:text="@string/modifier_question" />
+            <TextView
+                style="@style/TitreSection"
+                android:text="@string/section_demo" />
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/reponses_demo"
+                style="@style/Ligne"
+                android:text="@string/reponses_demo" />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingStart="20dp"
+                android:paddingEnd="88dp"
+                android:paddingBottom="8dp"
+                android:text="@string/reponses_demo_detail"
+                android:textAppearance="?attr/textAppearanceBodySmall"
+                android:textColor="?attr/colorOnSurfaceVariant" />
+            <TextView
+                style="@style/TitreSection"
+                android:text="@string/section_aide" />
+            <TextView
+                android:id="@+id/support"
+                style="@style/Ligne"
+                android:drawableStart="@drawable/ic_email"
+                android:text="@string/contacter_support" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

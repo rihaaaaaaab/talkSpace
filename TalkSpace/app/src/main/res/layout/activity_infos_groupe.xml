@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/colorSurface"
+    android:orientation="vertical">
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/barre"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        app:title="@string/infos_groupe"
+        app:navigationIcon="@drawable/ic_retour"
+        app:navigationContentDescription="@string/retour" />
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="0dp">
+            <com.talkspace.app.core.ui.AvatarView
+                android:id="@+id/avatar"
+                android:layout_width="96dp"
+                android:layout_height="96dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="8dp"
+                android:importantForAccessibility="no" />
+            <TextView
+                android:id="@+id/titre"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:gravity="center"
+                android:paddingStart="24dp"
+                android:paddingEnd="24dp"
+                android:textAppearance="?attr/textAppearanceHeadlineSmall"
+                android:textColor="?attr/colorOnSurface" />
+            <TextView
+                android:id="@+id/description"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:layout_marginBottom="12dp"
+                android:gravity="center"
+                android:paddingStart="24dp"
+                android:paddingEnd="24dp"
+                android:textAppearance="?attr/textAppearanceBodyMedium"
+                android:textColor="?attr/colorOnSurfaceVariant" />
+            <TextView
+                android:id="@+id/modifier"
+                style="@style/Ligne"
+                android:drawableStart="@drawable/ic_modifier"
+                android:text="@string/modifier_groupe" />
+            <TextView
+                android:id="@+id/ajouter"
+                style="@style/Ligne"
+                android:drawableStart="@drawable/ic_ajouter"
+                android:text="@string/ajouter_membres" />
+            <TextView
+                android:id="@+id/sondage"
+                style="@style/Ligne"
+                android:drawableStart="@drawable/ic_sondage"
+                android:text="@string/nouveau_sondage" />
+            <TextView
+                android:id="@+id/nombre"
+                style="@style/TitreSection" />
+            <LinearLayout
+                android:id="@+id/membres"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+            <TextView
+                android:id="@+id/quitter"
+                style="@style/Ligne"
+                android:drawableStart="@drawable/ic_quitter"
+                android:text="@string/quitter_groupe"
+                android:textColor="?attr/colorError"
+                app:drawableTint="?attr/colorError" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

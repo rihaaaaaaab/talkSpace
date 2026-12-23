@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Mémorise l'image attendue par une vue réutilisée dans une liste -->
+    <item name="image_demandee" type="id" />
+</resources>

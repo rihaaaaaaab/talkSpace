@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Un seul thème : les couleurs changent toutes seules grâce à values-night/colors.xml -->
+<resources>
+    <style name="Theme.TalkSpace" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primaire</item>
+        <item name="colorOnPrimary">@color/sur_primaire</item>
+        <item name="colorPrimaryContainer">@color/primaire_conteneur</item>
+        <item name="colorOnPrimaryContainer">@color/sur_primaire_conteneur</item>
+        <item name="colorSecondary">@color/secondaire</item>
+        <item name="colorOnSecondary">@color/sur_secondaire</item>
+        <item name="colorSecondaryContainer">@color/secondaire_conteneur</item>
+        <item name="colorOnSecondaryContainer">@color/sur_secondaire_conteneur</item>
+        <item name="colorTertiary">@color/tertiaire</item>
+        <item name="colorOnTertiary">@color/sur_tertiaire</item>
+        <item name="colorTertiaryContainer">@color/tertiaire_conteneur</item>
+        <item name="colorOnTertiaryContainer">@color/sur_tertiaire_conteneur</item>
+        <item name="colorError">@color/erreur</item>
+        <item name="colorOnError">@color/sur_erreur</item>
+        <item name="android:colorBackground">@color/surface</item>
+        <item name="colorOnBackground">@color/sur_surface</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/sur_surface</item>
+        <item name="colorSurfaceVariant">@color/surface_haute</item>
+        <item name="colorOnSurfaceVariant">@color/sur_surface_douce</item>
+        <item name="colorSurfaceContainerLowest">@color/surface_carte</item>
+        <item name="colorSurfaceContainerLow">@color/surface_basse</item>
+        <item name="colorSurfaceContainer">@color/surface_moyenne</item>
+        <item name="colorSurfaceContainerHigh">@color/surface_haute</item>
+        <item name="colorSurfaceContainerHighest">@color/surface_max</item>
+        <item name="colorOutline">@color/contour</item>
+        <item name="colorOutlineVariant">@color/contour_leger</item>
+        <item name="android:windowBackground">@color/surface</item>
+    </style>
+
+    <style name="Champ" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">12dp</item>
+        <item name="boxCornerRadiusTopStart">14dp</item>
+        <item name="boxCornerRadiusTopEnd">14dp</item>
+        <item name="boxCornerRadiusBottomStart">14dp</item>
+        <item name="boxCornerRadiusBottomEnd">14dp</item>
+    </style>
+
+    <style name="Champ.Liste" parent="Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">12dp</item>
+        <item name="boxCornerRadiusTopStart">14dp</item>
+        <item name="boxCornerRadiusTopEnd">14dp</item>
+        <item name="boxCornerRadiusBottomStart">14dp</item>
+        <item name="boxCornerRadiusBottomEnd">14dp</item>
+    </style>
+
+    <style name="Bouton" parent="Widget.Material3.Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">56dp</item>
+        <item name="android:layout_marginTop">16dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="cornerRadius">16dp</item>
+    </style>
+
+    <style name="Bouton.Contour" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="android:layout_marginTop">8dp</item>
+        <item name="cornerRadius">16dp</item>
+    </style>
+
+    <!-- Ligne cliquable de profil, de paramètres ou de menu -->
+    <style name="Ligne">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">56dp</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:paddingStart">20dp</item>
+        <item name="android:paddingEnd">20dp</item>
+        <item name="android:paddingTop">8dp</item>
+        <item name="android:paddingBottom">8dp</item>
+        <item name="android:drawablePadding">20dp</item>
+        <item name="android:textAppearance">?attr/textAppearanceBodyLarge</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="android:background">?android:attr/selectableItemBackground</item>
+    </style>
+
+    <style name="TitreSection">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:paddingStart">20dp</item>
+        <item name="android:paddingEnd">20dp</item>
+        <item name="android:paddingTop">20dp</item>
+        <item name="android:paddingBottom">6dp</item>
+        <item name="android:textAppearance">?attr/textAppearanceTitleSmall</item>
+        <item name="android:textColor">?attr/colorPrimary</item>
+    </style>
+
+    <style name="EtatVide">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:gravity">center</item>
+        <item name="android:padding">40dp</item>
+        <item name="android:textAppearance">?attr/textAppearanceBodyLarge</item>
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+        <item name="android:visibility">gone</item>
+    </style>
+</resources>
